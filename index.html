@@ -1,324 +1,39 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>El Viejo Bacco – Vinoteca Premium</title>
-
-    <style>
-        body {
-            margin: 0;
-            font-family: "Montserrat", sans-serif;
-            background-color: #0B0B0B;
-            color: #E9E3D5;
-        }
-
-        header {
-            background: url(20240327165035_saldungaray-bodega-orig-1.webp) center/cover no-repeat;
-            height: 40vh;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            text-align: center;
-            padding: 20px;
-        }
-
-        header h1 {
-            font-family: "Playfair Display", serif;
-            font-size: 4rem;
-            color: #D4AF37;
-            text-shadow: 0 0 15px #000;
-        }
-
-        header p {
-            max-width: 600px;
-            font-size: 1.3rem;
-            text-shadow: 0 0 10px #000;
-        }
-
-        .btn {
-            margin-top: 25px;
-            padding: 14px 30px;
-            background-color: #D4AF37;
-            color: #0B0B0B;
-            text-decoration: none;
-            font-weight: bold;
-            border-radius: 6px;
-            transition: 0.3s;
-        }
-
-        .btn:hover {
-            background-color: #f7d47b;
-        }
-
-        section {
-            padding: 60px 10%;
-        }
-
-        h2 {
-            font-family: "Playfair Display", serif;
-            color: #D4AF37;
-            font-size: 2.5rem;
-            border-left: 5px solid #D4AF37;
-            padding-left: 15px;
-        }
-
-        /* CATÁLOGO */
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-            gap: 40px;
-            margin-top: 40px;
-        }
-
-        .card {
-            background-color: #141414;
-            border: 1px solid #D4AF3720;
-            padding: 20px;
-            border-radius: 10px;
-            transition: 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            border-color: #D4AF37;
-        }
-
-        .card img {
-            width: 100%;
-            height: 260px;
-            object-fit: cover;
-            border-radius: 8px;
-        }
-
-        .nombre {
-            font-size: 1.3rem;
-            margin-top: 12px;
-            font-weight: bold;
-        }
-
-        .price {
-            font-size: 1.4rem;
-            color: #D4AF37;
-            margin: 6px 0;
-        }
-
-        .btn-add, .btn-buy-now {
-            padding: 10px;
-            width: 100%;
-            border-radius: 6px;
-            cursor: pointer;
-            text-align: center;
-            font-weight: bold;
-            margin-top: 10px;
-            transition: 0.3s;
-        }
-
-        .btn-add {
-            background-color: #D4AF37;
-            color: #0B0B0B;
-        }
-
-        .btn-add:hover {
-            background-color: #f7d47b;
-        }
-
-        .btn-buy-now {
-            background-color: #B8860B;
-            color: #fff;
-        }
-
-        .btn-buy-now:hover {
-            background-color: #D4AF37;
-        }
-
-        /* BOTÓN CARRITO */
-        #btn-carrito {
-            position: fixed;
-            top: 20px;
-            right: 20px;
-            background-color: #D4AF37;
-            color: #000;
-            padding: 12px 20px;
-            border-radius: 8px;
-            cursor: pointer;
-            font-weight: bold;
-            z-index: 1000;
-        }
-
-        /* PANEL CARRITO */
-        #carrito {
-            position: fixed;
-            right: -400px;
-            top: 0;
-            width: 350px;
-            height: 100%;
-            background-color: #0F0F0F;
-            border-left: 2px solid #D4AF37;
-            padding: 25px;
-            transition: 0.4s;
-            z-index: 999;
-        }
-
-        #carrito.open {
-            right: 0;
-        }
-
-        .producto-carrito {
-            margin-bottom: 15px;
-            padding-bottom: 10px;
-            border-bottom: 1px solid #D4AF3730;
-        }
-
-        .total {
-            margin-top: 20px;
-            font-size: 1.3rem;
-            font-weight: bold;
-            color: #D4AF37;
-        }
-
-        .btn-wa {
-            display: block;
-            background-color: #25D366;
-            padding: 12px;
-            text-align: center;
-            color: white;
-            border-radius: 6px;
-            text-decoration: none;
-            font-weight: bold;
-            margin-top: 20px;
-        }
-
-        footer {
-            text-align: center;
-            padding: 20px;
-            background-color: #000;
-            color: #D4AF37;
-            margin-top: 50px;
-        }
-    </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Agua Reparto — Demo</title>
+<style>
+:root{--blue:#0865c9;--navy:#103c78;--light:#eef6ff;--green:#19a65a;--ink:#17324f;--muted:#66788d;--line:#dbe6f2}*{box-sizing:border-box}body{margin:0;background:#edf4fb;color:var(--ink);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif}header{background:linear-gradient(120deg,#075bb7,#1685ef);color:white;padding:20px 16px 16px;box-shadow:0 4px 18px #174f8725}header .brand{font-size:25px;font-weight:850;letter-spacing:-.5px}header p{margin:3px 0 0;opacity:.92;font-size:14px}.wrap{max-width:760px;margin:auto;padding:14px}.tabs{display:flex;gap:8px;margin:0 0 14px}.tabs button{flex:1;padding:12px;border:1px solid #c9dced;border-radius:14px;background:white;color:var(--navy);font-weight:750}.tabs button.active{background:var(--blue);color:white;border-color:var(--blue)}h2{font-size:21px;margin:8px 0 12px}.products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card,.panel{background:white;border:1px solid var(--line);border-radius:18px;padding:14px;box-shadow:0 3px 12px #18446b0b}.pic{height:104px;display:grid;place-items:center;background:linear-gradient(150deg,#e9f5ff,#f9fcff);border-radius:13px;font-size:55px}.card h3{font-size:16px;margin:10px 0 3px}.price{font-weight:800;color:var(--navy);margin-bottom:9px}.btn{border:0;border-radius:12px;background:var(--blue);color:white;padding:11px 13px;font-weight:750;cursor:pointer}.btn.green{background:var(--green)}.btn.light{background:#e8f2ff;color:var(--navy)}.btn.red{background:#e74c4c}.btn:active{transform:scale(.98)}.card .btn{width:100%}.row{display:flex;justify-content:space-between;align-items:center;gap:10px}.small{color:var(--muted);font-size:13px}.cartline{display:flex;align-items:center;gap:10px;padding:12px 0;border-bottom:1px solid var(--line)}.cartline:last-child{border:0}.qty{display:flex;align-items:center;gap:8px}.qty button{border:0;border-radius:9px;background:#eaf3ff;color:var(--blue);font-weight:800;width:30px;height:30px}.input{width:100%;border:1px solid #c9dced;border-radius:12px;padding:12px;font:inherit;margin:7px 0}.hide{display:none!important}.total{font-size:20px;font-weight:850}.notice{background:#e8fff1;border:1px solid #b9ebcd;color:#126d39;padding:12px;border-radius:14px;margin:10px 0}.order{border:1px solid var(--line);border-radius:15px;padding:13px;margin:10px 0;background:#fff}.order h3{margin:0 0 5px}.status{display:inline-block;border-radius:999px;padding:5px 10px;background:#fff4cf;color:#855b00;font-size:12px;font-weight:750}.status.accepted{background:#dff5e9;color:#167042}.status.route{background:#e2efff;color:#135ba8}.status.done{background:#e6e9ed;color:#445363}.foot{text-align:center;color:var(--muted);font-size:12px;padding:22px 8px}.empty{text-align:center;color:var(--muted);padding:18px}.mapfake{background:linear-gradient(45deg,#e6f3e5,#e9f1fa);border-radius:14px;padding:20px;text-align:center;border:1px dashed #aac7e5;margin:7px 0}.mapfake strong{display:block;margin-bottom:6px}@media(min-width:600px){.products{grid-template-columns:repeat(3,minmax(0,1fr))}}
+</style>
 </head>
-
 <body>
-
-<header>
-    <h1>El Viejo Bacco</h1>
-    <p>Vinoteca premium con una selección exquisita de vinos de autor, reservas exclusivas y etiquetas difíciles de conseguir.</p>
-    <a href="#catalogo" class="btn">Ver Catálogo</a>
-</header>
-
-<button id="btn-carrito">🛒 Carrito</button>
-
-<section id="catalogo">
-    <h2>Catálogo de Vinos</h2>
-    <div id="productos" class="grid"></div>
+<header><div class="brand">💧 Agua Reparto</div><p>Pedí fácil, recibí en tu casa · DEMO</p></header>
+<div class="wrap">
+<div class="tabs"><button id="tabShop" class="active" onclick="show('shop')">🛒 Pedidos</button><button id="tabAdmin" onclick="show('admin')">📋 Administración <span id="badge"></span></button></div>
+<section id="shop">
+<h2>Catálogo de productos</h2><div class="products" id="products"></div>
+<div class="panel" style="margin-top:14px"><h2>🛒 Mi pedido</h2><div id="cart"></div><div id="checkout" class="hide"><hr style="border:0;border-top:1px solid var(--line)"><label>Nombre</label><input class="input" id="customer" placeholder="Tu nombre"><label>Teléfono</label><input class="input" id="phone" placeholder="Tu teléfono" type="tel"><label>Dirección</label><input class="input" id="address" placeholder="Calle y número"><label>Ubicación (simulación)</label><button class="btn light" onclick="setLocation()">📍 Marcar ubicación en mapa</button><div id="loc" class="mapfake small">Aún no marcaste una ubicación</div><label>Notas para el repartidor (opcional)</label><textarea class="input" id="notes" placeholder="Timbre, horario, etc."></textarea><div class="row" style="margin:12px 0"><span>Total</span><span class="total" id="checkoutTotal"></span></div><button class="btn green" style="width:100%" onclick="sendOrder()">Confirmar pedido</button></div></div>
+<div id="success" class="notice hide">✅ ¡Pedido enviado en esta simulación! Podés verlo en la pestaña Administración.</div>
 </section>
-
-<!-- CARRITO -->
-<div id="carrito">
-    <h3 style="color:#D4AF37;">Tu Carrito</h3>
-    <div id="items"></div>
-    <p class="total" id="total"></p>
-    <a id="btn-wa" class="btn-wa" target="_blank">Finalizar pedido por WhatsApp</a>
+<section id="admin" class="hide"><h2>Pedidos recibidos</h2><p class="small">Panel de prueba: los pedidos que envíes desde el catálogo aparecen aquí.</p><div id="orders"></div><button class="btn light" onclick="clearDemo()">Restablecer demo</button></section>
+<div class="foot">Prototipo interactivo · Datos ficticios · No envía pedidos reales ni usa GPS</div>
 </div>
-
-<footer>
-    El Viejo Bacco © 2025 · Venta exclusiva para mayores de 18 años
-</footer>
-
 <script>
-    // -----------------------------
-    // CATÁLOGO DE PRODUCTOS
-    // -----------------------------
-    let productos = [
-        {
-            nombre: "Vino Gran Reserva 2018",
-            precio: 12000, // ARS
-            img: "https://images.unsplash.com/photo-1531750026848-8adae4c64e2d?auto=format&fit=crop&w=500&q=80"
-        },
-        {
-            nombre: "Malbec Premium 2019",
-            precio: 9500,
-            img: "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?auto=format&fit=crop&w=500&q=80"
-        },
-        {
-            nombre: "Cosecha de Autor 2020",
-            precio: 7800,
-            img: "https://images.unsplash.com/photo-1607171646891-7c7a1790f5db?auto=format&fit=crop&w=500&q=80"
-        },
-        {
-            nombre: "Cabernet Sauvignon Reserva",
-            precio: 8700,
-            img: "https://images.unsplash.com/photo-1612197202075-d3cfa0377b58?auto=format&fit=crop&w=500&q=80"
-        }
-    ];
-
-    let contenedor = document.getElementById("productos");
-
-    productos.forEach((p, i) => {
-        contenedor.innerHTML += `
-            <div class="card">
-                <img src="${p.img}">
-                <p class="nombre">${p.nombre}</p>
-                <p class="price">$${p.precio} ARS</p>
-                <div class="btn-add" onclick="addToCart(${i})">Agregar al carrito</div>
-                <div class="btn-buy-now" onclick="comprarAhora(${i})">Comprar ahora</div>
-            </div>
-        `;
-    });
-
-    // -----------------------------
-    // CARRITO
-    // -----------------------------
-    let carrito = [];
-
-    function addToCart(i) {
-        carrito.push(productos[i]);
-        actualizarCarrito();
-        alert("Producto agregado al carrito");
-    }
-
-    function comprarAhora(i) {
-        carrito = [productos[i]];
-        actualizarCarrito();
-        document.getElementById("carrito").classList.add("open");
-    }
-
-    document.getElementById("btn-carrito").onclick = () => {
-        document.getElementById("carrito").classList.toggle("open");
-    };
-
-    function actualizarCarrito() {
-        let items = document.getElementById("items");
-        let total = document.getElementById("total");
-
-        items.innerHTML = "";
-        let suma = 0;
-
-        carrito.forEach(p => {
-            items.innerHTML += `
-                <div class="producto-carrito">
-                    <strong>${p.nombre}</strong><br>
-                    $${p.precio} ARS
-                </div>`;
-            suma += p.precio;
-        });
-
-        total.innerHTML = "Total: $" + suma + " ARS";
-
-        // PON TU NÚMERO DE WHATSAPP
-        let numero = "549XXXXXXXXXX";
-
-        let texto = encodeURIComponent(
-            "Hola, quisiera pedir:\n" +
-            carrito.map(p => `• ${p.nombre} – $${p.precio} ARS`).join("\n") +
-            `\nTotal: $${suma} ARS`
-        );
-
-        document.getElementById("btn-wa").href = `https://wa.me/${numero}?text=${texto}`;
-    }
+const productsData=[{id:1,name:'Bidón 20 litros',price:6000,emoji:'🫙'},{id:2,name:'Agua 2 litros',price:1500,emoji:'🧴'},{id:3,name:'Agua 1,5 litros',price:1200,emoji:'🥤'},{id:4,name:'Pack x 6 botellas',price:7500,emoji:'📦'},{id:5,name:'Soda 1,5 litros',price:1400,emoji:'🫧'},{id:6,name:'Bidón 12 litros',price:4500,emoji:'💧'}];let cart={},orders=[],fakeLoc=false;
+const money=n=>n.toLocaleString('es-AR',{style:'currency',currency:'ARS',maximumFractionDigits:0});
+function renderProducts(){document.getElementById('products').innerHTML=productsData.map(p=>`<div class="card"><div class="pic">${p.emoji}</div><h3>${p.name}</h3><div class="price">${money(p.price)}</div><button class="btn" onclick="add(${p.id})">Agregar +</button></div>`).join('')}
+function add(id){cart[id]=(cart[id]||0)+1;renderCart()}
+function sub(id){if(cart[id]>1)cart[id]--;else delete cart[id];renderCart()}
+function total(){return productsData.reduce((s,p)=>s+(cart[p.id]||0)*p.price,0)}
+function renderCart(){let ids=Object.keys(cart);const box=document.getElementById('cart');if(!ids.length){box.innerHTML='<div class="empty">Todavía no agregaste productos.</div>';document.getElementById('checkout').classList.add('hide');return}box.innerHTML=ids.map(id=>{let p=productsData.find(x=>x.id==id);return `<div class="cartline"><div style="font-size:30px">${p.emoji}</div><div style="flex:1"><strong>${p.name}</strong><div class="small">${money(p.price)} c/u</div></div><div class="qty"><button onclick="sub(${id})">−</button><strong>${cart[id]}</strong><button onclick="add(${id})">+</button></div></div>`}).join('')+`<div class="row" style="padding-top:12px"><strong>Total</strong><span class="total">${money(total())}</span></div><button class="btn green" style="width:100%;margin-top:12px" onclick="checkout()">Continuar</button>`;document.getElementById('checkout').classList.add('hide')}
+function checkout(){document.getElementById('checkout').classList.remove('hide');document.getElementById('checkoutTotal').textContent=money(total());document.getElementById('checkout').scrollIntoView({behavior:'smooth',block:'center'})}
+function setLocation(){fakeLoc=true;document.getElementById('loc').innerHTML='<strong>📍 Ubicación de prueba marcada</strong>Este prototipo no accede al GPS ni a Google Maps.'}
+function sendOrder(){let name=document.getElementById('customer').value.trim(),phone=document.getElementById('phone').value.trim(),address=document.getElementById('address').value.trim();if(!name||!phone||!address||!fakeLoc){alert('Completá nombre, teléfono, dirección y marcá la ubicación de prueba.');return}let items=productsData.filter(p=>cart[p.id]).map(p=>({name:p.name,qty:cart[p.id],price:p.price}));orders.unshift({id:104+orders.length,name,phone,address,loc:fakeLoc,notes:document.getElementById('notes').value,items,total:total(),status:'Pendiente',time:new Date().toLocaleTimeString('es-AR',{hour:'2-digit',minute:'2-digit'})});cart={};fakeLoc=false;renderCart();document.getElementById('checkout').classList.add('hide');document.getElementById('success').classList.remove('hide');document.getElementById('customer').value='';document.getElementById('phone').value='';document.getElementById('address').value='';document.getElementById('notes').value='';document.getElementById('loc').textContent='Aún no marcaste una ubicación';renderOrders();document.getElementById('badge').textContent=orders.length?`(${orders.length})`:''}
+function renderOrders(){const out=document.getElementById('orders');if(!orders.length){out.innerHTML='<div class="empty">Todavía no hay pedidos. Volvé a Pedidos y armá uno de prueba.</div>';return}out.innerHTML=orders.map(o=>`<div class="order"><div class="row"><h3>Pedido #${o.id}</h3><span class="status ${o.status==='Aceptado'?'accepted':o.status==='En reparto'?'route':o.status==='Entregado'?'done':''}">${o.status}</span></div><strong>${o.name}</strong> · ${o.phone}<p class="small">📍 ${o.address} · ${o.time}</p><div>${o.items.map(i=>`<div class="row small" style="padding:3px 0"><span>${i.qty} × ${i.name}</span><strong>${money(i.qty*i.price)}</strong></div>`).join('')}</div><hr style="border:0;border-top:1px solid var(--line)"><div class="row"><strong>Total</strong><span class="total">${money(o.total)}</span></div>${o.notes?`<p class="small">Nota: ${o.notes}</p>`:''}<p class="small">📍 Enlace a mapa: <em>(simulado)</em></p><div class="row" style="flex-wrap:wrap;margin-top:10px"><button class="btn green" onclick="statusChange(${o.id},'Aceptado')">Aceptar</button><button class="btn light" onclick="statusChange(${o.id},'En reparto')">En reparto</button><button class="btn light" onclick="statusChange(${o.id},'Entregado')">Entregado</button><button class="btn red" onclick="statusChange(${o.id},'Cancelado')">Cancelar</button></div></div>`).join('')}
+function statusChange(id,s){let o=orders.find(x=>x.id===id);if(o)o.status=s;renderOrders()}
+function show(s){document.getElementById('shop').classList.toggle('hide',s!=='shop');document.getElementById('admin').classList.toggle('hide',s!=='admin');document.getElementById('tabShop').classList.toggle('active',s==='shop');document.getElementById('tabAdmin').classList.toggle('active',s==='admin');if(s==='admin')renderOrders()}
+function clearDemo(){if(confirm('¿Borrar los pedidos de esta demo y empezar de nuevo?')){orders=[];renderOrders();document.getElementById('badge').textContent=''}}renderProducts();renderCart();renderOrders();
 </script>
-
 </body>
 </html>
